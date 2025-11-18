@@ -1,5 +1,5 @@
 <h1 align="center">Hey! 👋 I'm Nadine Ziadi</h1>
-<h3 align="center">💻 Software Engineering Student | Full-Stack Developer</h3>
+<h3 align="center">💻 Software Engineering Student | Full-Stack Developer | DevOps & AI Enthusiast</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -11,7 +11,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a Software Engineering student at **ESPRIT** currently seeking a **PFE opportunity** for February-July 2025. I love building full-stack applications and exploring new technologies. 
+I'm a Software Engineering student at **ESPRIT** currently seeking a **PFE opportunity** for January-June 2026. I love building full-stack applications and exploring new technologies. 
 
 - 🎓 **ESPRIT** - Software Engineering
 - 🏆 **ESEN** - Valedictorian in Business Computing
@@ -56,7 +56,7 @@ I'm a Software Engineering student at **ESPRIT** currently seeking a **PFE oppor
 
 - 🔭 **Student Helper** - AI academic assistant (Angular + Spring Boot)
 - 🌱 **GYMINI** - Fitness mobile app (Flutter)
-- 💼 **PFE Opportunity** - February to July 2025
+- 💼 **PFE Opportunity** - January to June 2025
 - 📚 Learning **DevOps practices** & **AI integrations**
 
 ---
